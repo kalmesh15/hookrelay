@@ -1,0 +1,31 @@
+# Java and Maven
+target/
+*.class
+
+# React and Node.js
+node_modules/
+dist/
+coverage/
+
+# IntelliJ IDEA
+.idea/
+*.iml
+out/
+
+# VS Code
+.vscode/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Application logs
+*.log
+logs/
+
+# Operating system
+.DS_Store
+Thumbs.db
