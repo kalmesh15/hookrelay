@@ -1,4 +1,4 @@
-package com.hookrelay.hookrelay_backend;
+package com.hookrelay;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;
@@ -12,11 +12,6 @@ class HookrelayBackendApplicationTests {
 	void contextLoads() {
 	}
 
-	@Test
-	void shouldVerifyCiFailureDetection() {
-		org.junit.jupiter.api.Assertions.fail(
-				"Intentional CI verification failure"
-		);
-	}
+
 
 }
