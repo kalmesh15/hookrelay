@@ -12,4 +12,11 @@ class HookrelayBackendApplicationTests {
 	void contextLoads() {
 	}
 
+	@Test
+	void shouldVerifyCiFailureDetection() {
+		org.junit.jupiter.api.Assertions.fail(
+				"Intentional CI verification failure"
+		);
+	}
+
 }
