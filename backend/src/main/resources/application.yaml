@@ -2,6 +2,11 @@ spring:
   application:
     name: hookrelay
 
+  jpa:
+    open-in-view: false
+    hibernate:
+      ddl-auto: none
+
 server:
   port: 8080
 
