@@ -8,8 +8,7 @@ spring:
       maximum-pool-size: 3
 
   jpa:
-    show-sql: false
-
+    show-sql: true
 
 logging:
   level:
